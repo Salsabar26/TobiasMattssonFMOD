@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{3131d1c1-a3b7-4492-ad8a-111eb1aae27f}">
+		<property name="assetPath">
+			<value>Interactables/intaractable_pillar_destroy_debris_long.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>3.5882291666666668</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{7deda735-f482-4680-82c0-9996b5d1274c}</destination>
+		</relationship>
+	</object>
+</objects>

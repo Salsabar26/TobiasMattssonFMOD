@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{ed38dc97-bdc2-4a74-92dc-513958c41119}">
+		<property name="assetPath">
+			<value>Enemies/enemy_death_scream_08.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>2.5848541666666667</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{7deda735-f482-4680-82c0-9996b5d1274c}</destination>
+		</relationship>
+	</object>
+</objects>

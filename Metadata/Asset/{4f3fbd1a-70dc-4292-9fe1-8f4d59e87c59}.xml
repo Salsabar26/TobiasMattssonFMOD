@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="EncodableAsset" id="{4f3fbd1a-70dc-4292-9fe1-8f4d59e87c59}">
+		<property name="assetPath">
+			<value>Player/PlayerDamage/</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{7deda735-f482-4680-82c0-9996b5d1274c}</destination>
+		</relationship>
+	</object>
+</objects>

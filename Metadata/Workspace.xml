@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="Workspace" id="{dd728aa9-fd06-44d0-9bd1-6ec16048e7e2}">
+		<property name="builtBanksOutputDirectory">
+			<value>../TobiasMattsson/Assets/Plugins/FMOD/Banks</value>
+		</property>
+		<relationship name="masterEventFolder">
+			<destination>{cd4a34a7-92dc-41b2-ad8e-ddc123f235fc}</destination>
+		</relationship>
+		<relationship name="masterTagFolder">
+			<destination>{bdfc8534-d27b-4d06-b7f0-4f4cc24e5a86}</destination>
+		</relationship>
+		<relationship name="masterEffectPresetFolder">
+			<destination>{1f014cb5-19df-4d8b-9ee3-beda67fcb61d}</destination>
+		</relationship>
+		<relationship name="masterParameterPresetFolder">
+			<destination>{217d117e-ecff-4be8-957e-67d079da72ca}</destination>
+		</relationship>
+		<relationship name="masterBankFolder">
+			<destination>{f339a9cd-953b-4bc9-88db-b657767355ab}</destination>
+		</relationship>
+		<relationship name="masterSandboxFolder">
+			<destination>{0c4033bf-8a2e-4c43-9e40-b44333523c7e}</destination>
+		</relationship>
+		<relationship name="masterAssetFolder">
+			<destination>{7deda735-f482-4680-82c0-9996b5d1274c}</destination>
+		</relationship>
+		<relationship name="mixer">
+			<destination>{9bfa388d-0d1c-444c-9fb1-57afdecce016}</destination>
+		</relationship>
+		<relationship name="profilerSessionFolder">
+			<destination>{ea9c61fe-7c55-42c5-a47f-ce74c672cec8}</destination>
+		</relationship>
+		<relationship name="platforms">
+			<destination>{c562332c-8d3d-45be-8da3-51d9aafb951a}</destination>
+		</relationship>
+	</object>
+</objects>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{8aa9f97c-bf70-44a5-be69-a95e665a6db3}">
+		<property name="name">
+			<value>BossStage</value>
+		</property>
+		<relationship name="folder">
+			<destination>{370dbba9-677d-4c4b-8d13-ae33fe89c529}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{2c4cf438-9120-4880-8ef3-8de88a939af0}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{2c4cf438-9120-4880-8ef3-8de88a939af0}">
+		<property name="parameterType">
+			<value>1</value>
+		</property>
+		<property name="minimum">
+			<value>1</value>
+		</property>
+		<property name="maximum">
+			<value>5</value>
+		</property>
+		<property name="initialValue">
+			<value>1</value>
+		</property>
+	</object>
+</objects>

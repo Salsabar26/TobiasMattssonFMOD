@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="DataFile" id="{bb620661-2dee-4eb6-9c17-7ddfdf082689}">
+		<property name="assetPath">
+			<value>Enemies/._enemy_spitter_attack_projectile_03.wav</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{7deda735-f482-4680-82c0-9996b5d1274c}</destination>
+		</relationship>
+	</object>
+</objects>
