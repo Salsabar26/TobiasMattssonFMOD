@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="Workspace" id="{dd728aa9-fd06-44d0-9bd1-6ec16048e7e2}">
 		<property name="builtBanksOutputDirectory">
-			<value>../TobiasMattsson/Assets/Plugins/FMOD/Banks</value>
+			<value>../../../UNITY_projects/TobiasMattsson/Assets/Plugins/FMOD/Banks</value>
 		</property>
 		<relationship name="masterEventFolder">
 			<destination>{cd4a34a7-92dc-41b2-ad8e-ddc123f235fc}</destination>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{5872bb28-103d-4ab0-b3a2-df40f3fa57c2}">
+		<property name="name">
+			<value>PlaySpawnJingle</value>
+		</property>
+		<relationship name="folder">
+			<destination>{81bca84a-4321-49c9-b4f1-e13b2ccd3a50}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{880acf65-89d0-4842-b538-d42a82f09735}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{880acf65-89d0-4842-b538-d42a82f09735}">
+		<property name="isGlobal">
+			<value>true</value>
+		</property>
+		<property name="initialValue">
+			<value>1</value>
+		</property>
+		<property name="isExposedRecursively">
+			<value>false</value>
+		</property>
+	</object>
+</objects>
