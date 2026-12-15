@@ -2,13 +2,13 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{cb41603f-ef16-43d6-9dea-73ae178bfa50}">
 		<property name="name">
-			<value>Spawnjingle</value>
+			<value>Spawn</value>
 		</property>
 		<property name="outputFormat">
 			<value>1</value>
 		</property>
 		<relationship name="folder">
-			<destination>{cd4a34a7-92dc-41b2-ad8e-ddc123f235fc}</destination>
+			<destination>{aa4f3812-b056-4f30-b4b9-d93741faeb58}</destination>
 		</relationship>
 		<relationship name="mixer">
 			<destination>{4040aaab-d6f1-41ab-a23e-c9647c60f64f}</destination>
